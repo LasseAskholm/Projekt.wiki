@@ -1,0 +1,1 @@
+Opstillet krav:
